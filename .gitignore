@@ -1,0 +1,15 @@
+echo "# Byte-compiled / optimized / DLL files" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.py[cod]" >> .gitignore
+echo "*.so" >> .gitignore
+echo "" >> .gitignore
+echo "# MediaPipe model (large file, better to let user download)" >> .gitignore
+echo "hand_landmarker.task" >> .gitignore
+echo "" >> .gitignore
+echo "# Virtual environment" >> .gitignore
+echo "venv/" >> .gitignore
+echo ".venv/" >> .gitignore
+echo "" >> .gitignore
+echo "# IDE files" >> .gitignore
+echo ".vscode/" >> .gitignore
+echo ".idea/" >> .gitignore
